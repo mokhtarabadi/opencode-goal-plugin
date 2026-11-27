@@ -4,6 +4,10 @@ All notable changes follow Keep a Changelog.
 
 ## [Unreleased]
 
+### Added
+
+- README.md Operational notes section documenting five operational gotchas: shared-file busy lease retry behaviour, goal_complete slow evidence gate re-running proof commands, idleParked versus blocked and resume remedy, per-session goal isolation, and corrupt state failing closed. Docs-only change; no code or tests touched.
+
 ## [0.3.0] - 2026-11-15
 
 ### Added
